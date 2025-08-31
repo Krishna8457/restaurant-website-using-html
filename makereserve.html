@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom-reserve</title>
+    <meta name="description" content="Webpage for a restaurant reservation">
+    <style>
+        label{
+            display: block;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <form action="thanks.html" method="post">
+        <fieldset>
+            <legend><h1>Book Reservation📜</h1></legend>
+
+            <label for="e_name">Name:
+                <input type="text" name="e_name" id="e_name" required placeholder="Krishna">
+            </label>
+
+            <label for="e_contact">Conatct no. :
+                <input type="tel" name="e_contact" id="e_contact" required placeholder="8960634561">
+            </label>
+
+            <label for="e_email">Email:
+                <input type="email" name="e_email" id="e_email" required placeholder="bloom123@gmail.com">
+            </label>
+
+            <label for="e_date">Choose date of reservation:
+                <input type="date" name="e_date" id="e_date" min="2025-08-17" max="2026-01-10" required>
+            </label>
+
+            <label for="e_time">Choose time of reservation:
+                <input type="time" name="e_time" id="e_time" min="11:00" max="22:00" required>
+            </label>
+
+            <label for="e_guest">Number of guest:
+                <input type="number" name="e_guest" id="e_guest" min="1" max="100" required>
+            </label>
+
+            <p>Choose your food preference:</p>
+            <label for="e_veg">
+                <input type="checkbox" name="e_choice" id="e_veg" value="Vegetarian">Vegetarian
+            </label>
+
+            <label for="e_nonveg">
+                <input type="checkbox" name="e_choice" id="e_nonveg" value="Non-Vegetarian">Non-Vegetarian
+            </label>
+
+            <label for="e_mess">Any special request:
+                <textarea name="e_mess" id="e_mess" cols="30" rows="5"></textarea>
+            </label>
+
+            <input type="reset" value="Reset form">
+            <button type="submit">Submit</button>
+        </fieldset>
+    </form><br>
+
+    <footer>
+        <a href="policy.html">Cancellation policy</a>
+        <p>Copyright &copy;1995</p>
+    </footer>
+
+    <a href="index.html"><img src="images/back button.png" alt="back button" width="120" height="auto"></a>
+</body>
+</html>
